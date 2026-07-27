@@ -1,2 +1,20 @@
-# student_management.py
-✅ Features of This Version Menu-driven &amp; easy to navigate Full CRUD operations: Create → add_student() Read → view_students() / search_student() Update → update_marks() Delete → delete_student() 
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/e60c3578-ed45-4adc-b8bf-6a984f02596f
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

@@ -1,0 +1,6 @@
+{
+  "name": "LifeSync Analytics",
+  "description": "Intelligent real-time productivity & task analytics dashboard with live tracking and interactive metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
